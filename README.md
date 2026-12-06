@@ -18,7 +18,7 @@
 - 🚀 Creator of **ViraCode**
 - 🔧 Maintainer of **VMD-Builder**
 - 🌐 Creator of **Server-Examples**
-- 🐍 Working on **PythonProjects**
+- 🐍 Working on **Advanced-Neural-Studio**
 - 💡 Interested in AI, software engineering and open source
 
 </details>
