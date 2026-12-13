@@ -1,77 +1,46 @@
 <div align="center">
 
-# ⚡ ViraBot Programming
+# 🔥 Ezel Deniz Soysal | ViraBot Programming🔥
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&duration=2500&pause=1000&color=00E6FF&center=true&vCenter=true&width=700&lines=Open+Source+Developer;Creator+of+ViraCode;AI+%26+Software+Projects;Building+Cool+Things" />
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,github,vscode" />
-</p>
-
-</div>
-
-<details open>
-<summary><b>🚀 About Me</b></summary>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&random=false&width=900&lines=Creator+of+ViraCode;Founder+of+Virabot+Programming;Open+Source+Developer;AI+Enthusiast;Scratch+Programmer;Future+Software+Engineer" />
 
 <br>
 
-- 🚀 Creator of **ViraCode**
-- 🔧 Maintainer of **VMD-Builder**
-- 🌐 Creator of **Server-Examples**
-- 🐍 Working on **Advanced-Neural-Studio**
-- 💡 Interested in AI, software engineering and open source
+🇹🇷 Turkey • 🚀 Creator of ViraCode • 🌍 Founder of Virabot Programming • 🤖 AI & Robotics • 🎮 Scratch Developer
 
-</details>
+<br><br>
 
-<details>
-<summary><b>📊 GitHub Stats</b></summary>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
 
-<br>
+<br><br>
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=virabot-programming&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virabot-programming&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=virabot-programming&show_icons=true&theme=shadow_red&hide_border=true&include_all_commits=true&count_private=true"/>
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=virabot-programming&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virabot-programming&layout=compact&theme=shadow_red&hide_border=true"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>🌟 Featured Projects</b></summary>
+<img src="https://streak-stats.demolab.com?user=virabot-programming&theme=highcontrast&background=000000&border=FF0000&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" />
 
-<br>
+<br><br>
 
-| Project | Description |
-|----------|-----------|
-| 🚀 ViraCode | Open-source IDE |
-| 🔧 VMD-Builder | Development toolkit |
-| 🌐 Server-Examples | Server examples |
-| 🐍 PythonProjects | Python experiments |
+<img src="https://github-profile-trophy.vercel.app/?username=virabot-programming&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=15" />
 
-</details>
+<br><br>
 
-<details>
-<summary><b>🔥 Activity</b></summary>
+### 🌐 CONNECT
+
+📧 eds72PROcoder@outlook.com  
+📧 ezeldenizsoysal@outlook.com  
+
+🎮 https://scratch.mit.edu/users/eds72PROcoder/
+
+💻 https://github.com/virabot-programming
 
 <br>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=virabot-programming&theme=tokyonight&hide_border=true"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=virabot-programming&color=red&style=for-the-badge" />
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=virabot-programming&theme=tokyo-night&hide_border=true"/>
-</p>
-
-</details>
-
-<div align="center">
-
-### ⚡ Code • Create • Innovate
-
-<img src="https://komarev.com/ghpvc/?username=virabot-programming&style=for-the-badge&color=00E6FF">
+### ❤️ CODE • CREATE • INNOVATE ❤️
 
 </div>
