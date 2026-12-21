@@ -1,54 +1,64 @@
 <div align="center">
 
-<h2>🎄 ❄️ ⭐ 🎁 🎅 🎁 ⭐ ❄️ 🎄</h2>
-
 <h1>🔥 Ezel Deniz Soysal | ViraBot Programming 🔥</h1>
 
-<p>
-🇹🇷 Turkey • 🚀 Creator of ViraCode • 🌍 Founder of Virabot Programming • 🤖 AI & Robotics • 🎮 Scratch Developer
-</p>
+🇹🇷 Turkey • 🚀 Creator of ViraCode • 🌍 Founder of ViraBot Programming • 🤖 AI & Robotics • 🎮 Scratch Developer
 
-<h3>🎄 ❄️ 🎄 ❄️ 🎄</h3>
+<br>
 
-<h2>🌐 CONNECT</h2>
-
-<p>
 📧 eds72PROcoder@outlook.com
-</p>
 
-<p>
 📧 ezeldenizsoysal@outlook.com
-</p>
 
-<p>
-🎮
-<a href="https://scratch.mit.edu/users/eds72PROcoder/">
-https://scratch.mit.edu/users/eds72PROcoder/
-</a>
-</p>
+🎮 https://scratch.mit.edu/users/eds72PROcoder/
 
-<p>
-💻
-<a href="https://github.com/virabot-programming">
-https://github.com/virabot-programming
-</a>
-</p>
+💻 https://github.com/virabot-programming
 
-<h3>❤️ CODE • CREATE • INNOVATE ❤️</h3>
+---
+Hello! I'm **Ezel Deniz Soysal**, also known as **eds72PROcoder** or **virabot-programming**.
 
-<h2>❄️ 🎄 ⭐ 🎁 ⭐ 🎄 ❄️</h2>
+I'm a developer from Türkiye who loves programming,
+artificial intelligence, robotics, and open-source software.
 
-<hr>
+I started programming with Scratch at the age of 7.
 
-<h2>🎅 NEW YEAR COUNTDOWN 🎅</h2>
+I enjoy building software, experimenting with new technologies,
+and contributing to open-source projects.
 
-<p>🎄 Days Until New Year 🎄</p>
+My goal is to make programming more accessible to everyone.
+<br>
+
+---
+
+<br>
 
 <img
-  src="./assets/new-year-countdown.svg"
-  width="700"
-  alt="Metallic New Year Countdown">
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=virabot-programming&theme=tokyo-night&hide_border=true"
+  alt="Contribution Activity"
+  width="100%"
+/>
 
-<h3>🎄 ❄️ ⭐ 🎁 🎅 🎁 ⭐ ❄️ 🎄</h3>
+<br><br>
+
+<img
+  src="assets/countdown.svg"
+  alt="Countdown"
+  width="600"
+  style="max-width:100%;height:auto;"
+/>
+
+<br><br>
+
+<img
+  src="assets/rubber-duck.svg"
+  alt="Rubber Duck"
+  width="150"
+/>
+
+<br><br>
+
+---
+
+<h3>❤️ CODE • CREATE • INNOVATE ❤️</h3>
 
 </div>
