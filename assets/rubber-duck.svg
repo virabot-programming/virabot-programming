@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="240" height="200"
+     viewBox="0 0 240 200">
+
+  <defs>
+    <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff176"/>
+      <stop offset="55%" stop-color="#ffdb29"/>
+      <stop offset="100%" stop-color="#f9b900"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Head -->
+  <circle cx="143" cy="69" r="43"
+          fill="url(#yellow)"/>
+
+  <!-- Body -->
+  <path d="
+    M 48 119
+    Q 28 105 24 90
+    Q 52 100 68 108
+    Q 95 91 135 99
+    Q 187 107 193 143
+    Q 200 175 153 180
+    L 92 180
+    Q 51 178 42 150
+    Q 37 135 48 119
+    Z"
+    fill="url(#yellow)"/>
+
+  <!-- Wing -->
+  <path d="
+    M 82 132
+    Q 115 114 154 137
+    Q 140 165 102 159
+    Q 86 153 82 132
+    Z"
+    fill="#ffca28"
+    stroke="#efa900"
+    stroke-width="3"/>
+
+  <!-- Beak -->
+  <path d="
+    M 177 74
+    Q 206 73 218 87
+    Q 208 101 177 94
+    Z"
+    fill="#ff9800"/>
+
+  <!-- Eye -->
+  <circle cx="157" cy="61" r="7"
+          fill="#202020"/>
+
+  <circle cx="159" cy="59" r="2"
+          fill="white"/>
+
+</svg>
