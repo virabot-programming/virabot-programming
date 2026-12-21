@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800"
+     height="170"
+     viewBox="0 0 800 170">
+
+  <defs>
+
+    <linearGradient id="metal"
+                    x1="0" y1="0"
+                    x2="0" y2="1">
+
+      <stop offset="0%"
+            stop-color="#ffffff"/>
+
+      <stop offset="20%"
+            stop-color="#bfc5ce"/>
+
+      <stop offset="50%"
+            stop-color="#565d69"/>
+
+      <stop offset="75%"
+            stop-color="#c4cbd4"/>
+
+      <stop offset="100%"
+            stop-color="#444b55"/>
+
+    </linearGradient>
+
+    <linearGradient id="screen"
+                    x1="0" y1="0"
+                    x2="0" y2="1">
+
+      <stop offset="0%"
+            stop-color="#262b33"/>
+
+      <stop offset="100%"
+            stop-color="#080b10"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <!-- Metallic Frame -->
+
+  <rect
+    x="5"
+    y="5"
+    width="790"
+    height="160"
+    rx="25"
+    fill="url(#metal)"
+    stroke="#e6e8eb"
+    stroke-width="3"
+  />
+
+  <!-- Digital Screen -->
+
+  <rect
+    x="20"
+    y="20"
+    width="760"
+    height="130"
+    rx="17"
+    fill="url(#screen)"
+  />
+
+  <!-- Year -->
+
+  <text
+    x="400"
+    y="60"
+    text-anchor="middle"
+    fill="#d6dce5"
+    font-family="monospace"
+    font-size="23"
+    font-weight="bold">
+    NEW YEAR 2027
+  </text>
+
+  <!-- Countdown -->
+
+  <text
+    x="400"
+    y="112"
+    text-anchor="middle"
+    fill="#70f5dc"
+    font-family="monospace"
+    font-size="33"
+    font-weight="bold">
+    10 DAYS 00 HOURS 00 MIN
+  </text>
+
+  <!-- Metallic Screws -->
+
+  <circle cx="42" cy="43" r="5"
+          fill="#aab2bd"/>
+
+  <circle cx="758" cy="43" r="5"
+          fill="#aab2bd"/>
+
+  <circle cx="42" cy="128" r="5"
+          fill="#aab2bd"/>
+
+  <circle cx="758" cy="128" r="5"
+          fill="#aab2bd"/>
+
+</svg>
