@@ -1,46 +1,54 @@
 <div align="center">
 
-# 🔥 Ezel Deniz Soysal | ViraBot Programming🔥
+<h2>🎄 ❄️ ⭐ 🎁 🎅 🎁 ⭐ ❄️ 🎄</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&random=false&width=900&lines=Creator+of+ViraCode;Founder+of+Virabot+Programming;Open+Source+Developer;AI+Enthusiast;Scratch+Programmer;Future+Software+Engineer" />
+<h1>🔥 Ezel Deniz Soysal | ViraBot Programming 🔥</h1>
 
-<br>
-
+<p>
 🇹🇷 Turkey • 🚀 Creator of ViraCode • 🌍 Founder of Virabot Programming • 🤖 AI & Robotics • 🎮 Scratch Developer
+</p>
 
-<br><br>
+<h3>🎄 ❄️ 🎄 ❄️ 🎄</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+<h2>🌐 CONNECT</h2>
 
-<br><br>
+<p>
+📧 eds72PROcoder@outlook.com
+</p>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=virabot-programming&show_icons=true&theme=shadow_red&hide_border=true&include_all_commits=true&count_private=true"/>
+<p>
+📧 ezeldenizsoysal@outlook.com
+</p>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virabot-programming&layout=compact&theme=shadow_red&hide_border=true"/>
+<p>
+🎮
+<a href="https://scratch.mit.edu/users/eds72PROcoder/">
+https://scratch.mit.edu/users/eds72PROcoder/
+</a>
+</p>
 
-<br><br>
+<p>
+💻
+<a href="https://github.com/virabot-programming">
+https://github.com/virabot-programming
+</a>
+</p>
 
-<img src="https://streak-stats.demolab.com?user=virabot-programming&theme=highcontrast&background=000000&border=FF0000&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" />
+<h3>❤️ CODE • CREATE • INNOVATE ❤️</h3>
 
-<br><br>
+<h2>❄️ 🎄 ⭐ 🎁 ⭐ 🎄 ❄️</h2>
 
-<img src="https://github-profile-trophy.vercel.app/?username=virabot-programming&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=15" />
+<hr>
 
-<br><br>
+<h2>🎅 NEW YEAR COUNTDOWN 🎅</h2>
 
-### 🌐 CONNECT
+<p>🎄 Days Until New Year 🎄</p>
 
-📧 eds72PROcoder@outlook.com  
-📧 ezeldenizsoysal@outlook.com  
+<img
+  src="./assets/new-year-countdown.svg"
+  width="700"
+  alt="Metallic New Year Countdown">
 
-🎮 https://scratch.mit.edu/users/eds72PROcoder/
-
-💻 https://github.com/virabot-programming
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=virabot-programming&color=red&style=for-the-badge" />
-
-### ❤️ CODE • CREATE • INNOVATE ❤️
+<h3>🎄 ❄️ ⭐ 🎁 🎅 🎁 ⭐ ❄️ 🎄</h3>
 
 </div>
