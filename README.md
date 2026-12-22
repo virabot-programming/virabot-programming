@@ -40,23 +40,6 @@ My goal is to make programming more accessible to everyone.
 
 <br><br>
 
-<img
-  src="assets/countdown.svg"
-  alt="Countdown"
-  width="600"
-  style="max-width:100%;height:auto;"
-/>
-
-<br><br>
-
-<img
-  src="assets/rubber-duck.svg"
-  alt="Rubber Duck"
-  width="150"
-/>
-
-<br><br>
-
 ---
 
 <h3>❤️ CODE • CREATE • INNOVATE ❤️</h3>
