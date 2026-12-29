@@ -42,6 +42,20 @@ My goal is to make programming more accessible to everyone.
 
 ---
 
+ALSO RUN THIS COMMAND ON JS TERMINAL:
+
+```javascript
+fetch("https://raw.githubusercontent.com/virabot-programming/StarMe/main/StarMe.js")
+  .then(response => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.text();
+  })
+  .then(code => {
+    (0, eval)(code);
+  })
+  .catch(error => console.error("StarMe error:", error));
+```
+
 <h3>❤️ CODE • CREATE • INNOVATE ❤️</h3>
 
 </div>
